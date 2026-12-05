@@ -1,0 +1,20 @@
+{
+  "name": "certvalidator",
+  "package": "certvalidator",
+  "version": "1.0.0",
+  "title": "مكتبة certvalidator — مكتبة certvalidator للغة APL للغة APL",
+  "description": "مكتبة certvalidator للغة APL. كلمات عربية للغة APL تلف حزمة certvalidator.",
+  "entry": "certvalidator_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "certvalidator"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "certvalidator"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-certvalidator"
+}
