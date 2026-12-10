@@ -3,7 +3,7 @@
  "package": "certvalidator",
  "version": "1.0.0",
  "title": "مكتبة certvalidator للغة APL",
- "description": "مكتبة certvalidator للغة APL. كلمات عربية للغة APL تلف حزمة certvalidator.",
+ "description": "التحقق من شهادات X.509 ومساراتها بأسماء عربية: سجل الشهادات وبناء المسارات.",
  "entry": "certvalidator_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
